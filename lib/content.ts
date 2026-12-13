@@ -24,6 +24,22 @@ export type ContentItem = {
 
 const ITEMS: ContentItem[] = [
   {
+    slug: "lesson-9",
+    title: "Lesson 9: The Second Coming of Christ, Part I",
+    kind: "lesson",
+    summary: "The Secret Advent, 1 Corinthians 15 and Matthew 24.",
+    page: true,
+    added: "2026-12-13",
+  },
+  {
+    slug: "lesson-8",
+    title: "Lesson 8: Paul’s 3rd Missionary Journey",
+    kind: "lesson",
+    summary: "Antioch to Jerusalem, Acts 18–21.",
+    page: true,
+    added: "2026-12-13",
+  },
+  {
     slug: "lesson-6",
     title: "Lesson 6: Mount Hor to Moab",
     kind: "lesson",
